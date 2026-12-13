@@ -1,0 +1,16 @@
+{
+  "targets": [
+    {
+      "expect_status": 200,
+      "keyword": "Example Domain",
+      "name": "example-site",
+      "url": "https://example.com/"
+    },
+    {
+      "expect_status": 200,
+      "name": "example-redirect-check",
+      "timeout": 15,
+      "url": "https://example.org/"
+    }
+  ]
+}
